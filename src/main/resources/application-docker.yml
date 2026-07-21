@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://mysql:3306/blog_system?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: blog_user
+    password: blog_password
+  data:
+    redis:
+      host: redis
+      port: 6379
+      database: 0
+
+jwt:
+  # In real deployment, override this with an environment variable or secret manager.
+  secret: ${JWT_SECRET:blog-system-docker-secret-key-please-change-this-in-production-2026}
+  expiration-ms: ${JWT_EXPIRATION_MS:86400000}

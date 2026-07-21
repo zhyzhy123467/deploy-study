@@ -1,0 +1,8 @@
+target/
+*.log
+.idea/
+.vscode/
+*.iml
+.env
+mysql-data/
+redis-data/
